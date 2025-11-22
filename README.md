@@ -1,0 +1,1 @@
+# baratote_shop
